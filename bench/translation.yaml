@@ -1,0 +1,48 @@
+# Translation, scored with chrF against one or more reference translations (the best match counts).
+# Sentences were written for this benchmark; none is copied from a corpus, so they cannot be memorized from one.
+category: translation
+kind: translation
+items:
+  # English → Georgian
+  - {id: TL-01, subcategory: en-ka, target_lang: ka, source: "Good morning! How are you?",
+     references: ["დილა მშვიდობისა! როგორ ხარ?", "დილა მშვიდობისა! როგორ ხართ?"]}
+  - {id: TL-02, subcategory: en-ka, target_lang: ka, source: "Where is the train station?",
+     references: ["სად არის რკინიგზის სადგური?", "სად არის ვაგზალი?"]}
+  - {id: TL-03, subcategory: en-ka, target_lang: ka, source: "I would like to book a room for two nights.",
+     references: ["მინდა ოთახის დაჯავშნა ორი ღამით.", "ორი ღამით ოთახის დაჯავშნა მსურს."]}
+  - {id: TL-04, subcategory: en-ka, target_lang: ka, source: "The weather is very cold today.",
+     references: ["დღეს ამინდი ძალიან ცივია.", "დღეს ძალიან ცივა."]}
+  - {id: TL-05, subcategory: en-ka, target_lang: ka, source: "My sister lives in Kutaisi and works as a teacher.",
+     references: ["ჩემი და ქუთაისში ცხოვრობს და მასწავლებლად მუშაობს."]}
+  - {id: TL-06, subcategory: en-ka, target_lang: ka, source: "Please write to me tomorrow.",
+     references: ["გთხოვ, ხვალ მომწერე.", "გთხოვთ, ხვალ მომწეროთ."]}
+  - {id: TL-07, subcategory: en-ka, target_lang: ka, source: "Last summer we visited the old church in Mtskheta.",
+     references: ["გასულ ზაფხულს მცხეთაში ძველ ეკლესიას ვესტუმრეთ.", "შარშან ზაფხულს მცხეთაში ძველი ეკლესია მოვინახულეთ."]}
+  - {id: TL-08, subcategory: en-ka, target_lang: ka, source: "How much does this cost?",
+     references: ["რა ღირს ეს?", "რამდენი ღირს ეს?"]}
+  - {id: TL-09, subcategory: en-ka, target_lang: ka, source: "The children are playing in the yard.",
+     references: ["ბავშვები ეზოში თამაშობენ."]}
+  - {id: TL-10, subcategory: en-ka, target_lang: ka, source: "I don't understand. Could you speak more slowly?",
+     references: ["ვერ გავიგე. შეგიძლიათ უფრო ნელა ილაპარაკოთ?", "არ მესმის. შეგიძლიათ უფრო ნელა ისაუბროთ?"]}
+  # Georgian → English
+  - {id: TL-11, subcategory: ka-en, target_lang: en, source: "გამარჯობა, მე ლუკა მქვია.",
+     references: ["Hello, my name is Luka.", "Hi, I'm Luka."]}
+  - {id: TL-12, subcategory: ka-en, target_lang: en, source: "ხვალ თბილისში წვიმა იქნება.",
+     references: ["It will rain in Tbilisi tomorrow.", "Tomorrow there will be rain in Tbilisi."]}
+  - {id: TL-13, subcategory: ka-en, target_lang: en, source: "ეს წიგნი ჩემმა მეგობარმა მაჩუქა.",
+     references: ["My friend gave me this book as a gift.", "This book was a gift from my friend."]}
+  - {id: TL-14, subcategory: ka-en, target_lang: en, source: "სასტუმრო ზღვასთან ახლოს მდებარეობს.",
+     references: ["The hotel is located near the sea.", "The hotel is close to the sea."]}
+  - {id: TL-15, subcategory: ka-en, target_lang: en, source: "მას ძალიან უყვარს ქართული მუსიკა.",
+     references: ["She loves Georgian music very much.", "He loves Georgian music very much.", "They really love Georgian music."],
+     explanation: "Georgian has no grammatical gender: მას is he, she or they. All readings are references."}
+  - {id: TL-16, subcategory: ka-en, target_lang: en, source: "ქართველები სტუმრებს დიდი პატივით ხვდებიან.",
+     references: ["Georgians welcome guests with great respect.", "Georgians greet their guests with great honor."]}
+  - {id: TL-17, subcategory: ka-en, target_lang: en, source: "გუშინ ბაზარში ხილი ვიყიდე.",
+     references: ["Yesterday I bought fruit at the market.", "I bought fruit at the market yesterday."]}
+  - {id: TL-18, subcategory: ka-en, target_lang: en, source: "შეგიძლიათ დამეხმაროთ?",
+     references: ["Can you help me?", "Could you help me?"]}
+  - {id: TL-19, subcategory: ka-en, target_lang: en, source: "ჩვენ მთაში ლაშქრობა გვიყვარს.",
+     references: ["We love hiking in the mountains.", "We like hiking in the mountains."]}
+  - {id: TL-20, subcategory: ka-en, target_lang: en, source: "სუფრას თამადა უძღვება.",
+     references: ["The tamada leads the feast.", "The toastmaster leads the supra.", "The toastmaster leads the feast."]}

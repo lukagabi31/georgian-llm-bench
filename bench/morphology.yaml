@@ -1,0 +1,36 @@
+# Morphology: inflect a noun. Each item names the case in Georgian grammatical terms, as a school textbook does.
+# `trap` is the form produced by ignoring the stem change being tested (syncope, vowel loss, o→v reduction).
+category: morphology
+kind: exact
+items:
+  - {id: MO-01, subcategory: regular, prompt: "დაწერე სიტყვა „სახლი“ მოთხრობით ბრუნვაში.", answers: [სახლმა], trap: სახლი}
+  - {id: MO-02, subcategory: regular, prompt: "დაწერე სიტყვა „სახლი“ ვითარებით ბრუნვაში.", answers: [სახლად], trap: სახლათ}
+  - {id: MO-03, subcategory: regular, prompt: "დაწერე სიტყვა „სახლი“ წოდებით ბრუნვაში.", answers: [სახლო], trap: სახლი}
+  - {id: MO-04, subcategory: regular, prompt: "დაწერე სიტყვა „კაცი“ მოთხრობით ბრუნვაში.", answers: [კაცმა], trap: კაცის}
+  - {id: MO-05, subcategory: syncope, prompt: "დაწერე სიტყვა „წყალი“ ნათესაობით ბრუნვაში.", answers: [წყლის], trap: წყალის,
+     explanation: "Syncope: the stem vowel drops before the genitive -ის."}
+  - {id: MO-06, subcategory: syncope, prompt: "დაწერე სიტყვა „წყალი“ მოთხრობით ბრუნვაში.", answers: [წყალმა], trap: წყლმა,
+     explanation: "No syncope before the ergative -მა: over-applying the rule gives *წყლმა."}
+  - {id: MO-07, subcategory: syncope, prompt: "დაწერე სიტყვა „სოფელი“ ნათესაობით ბრუნვაში.", answers: [სოფლის], trap: სოფელის}
+  - {id: MO-08, subcategory: syncope, prompt: "დაწერე სიტყვა „მეგობარი“ ნათესაობით ბრუნვაში.", answers: [მეგობრის], trap: მეგობარის}
+  - {id: MO-09, subcategory: syncope, prompt: "დაწერე სიტყვა „მასწავლებელი“ ნათესაობით ბრუნვაში.", answers: [მასწავლებლის], trap: მასწავლებელის}
+  - {id: MO-10, subcategory: syncope, prompt: "დაწერე სიტყვა „ფანჯარა“ ნათესაობით ბრუნვაში.", answers: [ფანჯრის], trap: ფანჯარის}
+  - {id: MO-11, subcategory: syncope, prompt: "დაწერე სიტყვა „ქვეყანა“ ნათესაობით ბრუნვაში.", answers: [ქვეყნის], trap: ქვეყანის}
+  - {id: MO-12, subcategory: syncope, prompt: "დაწერე სიტყვა „კალამი“ მოქმედებით ბრუნვაში.", answers: [კალმით], trap: კალამით}
+  - {id: MO-13, subcategory: reduction, prompt: "დაწერე სიტყვა „მინდორი“ ნათესაობით ბრუნვაში.", answers: [მინდვრის], trap: მინდორის,
+     explanation: "Reduction: ო becomes ვ when the stem vowel drops (მინდორი → მინდვრის)."}
+  - {id: MO-14, subcategory: no-syncope, prompt: "დაწერე სიტყვა „ქალაქი“ ნათესაობით ბრუნვაში.", answers: [ქალაქის], trap: ქალქის,
+     explanation: "Control item: most nouns keep their stem vowel; applying syncope everywhere is also an error."}
+  - {id: MO-15, subcategory: no-syncope, prompt: "დაწერე სიტყვა „თვალი“ ნათესაობით ბრუნვაში.", answers: [თვალის], trap: თვლის}
+  - {id: MO-16, subcategory: vowel-stem, prompt: "დაწერე სიტყვა „მთა“ ნათესაობით ბრუნვაში.", answers: [მთის], trap: მთას,
+     explanation: "Stems in -ა lose the -ა before -ის: მთა → მთის."}
+  - {id: MO-17, subcategory: vowel-stem, prompt: "დაწერე სიტყვა „მთა“ მოთხრობით ბრუნვაში.", answers: [მთამ], trap: მთამა}
+  - {id: MO-18, subcategory: vowel-stem, prompt: "დაწერე სიტყვა „ხე“ ნათესაობით ბრუნვაში.", answers: [ხის], trap: ხეს}
+  - {id: MO-19, subcategory: vowel-stem, prompt: "დაწერე სიტყვა „ტყე“ მოთხრობით ბრუნვაში.", answers: [ტყემ], trap: ტყემა}
+  - {id: MO-20, subcategory: vowel-stem, prompt: "დაწერე სიტყვა „ღვინო“ ნათესაობით ბრუნვაში.", answers: [ღვინის], trap: ღვინოს}
+  - {id: MO-21, subcategory: vowel-stem, prompt: "დაწერე სიტყვა „დრო“ ნათესაობით ბრუნვაში.", answers: [დროის], trap: დრის,
+     explanation: "Exception: monosyllabic stems keep their vowel (დროის), unlike ღვინო → ღვინის."}
+  - {id: MO-22, subcategory: plural, prompt: "დაწერე სიტყვა „სოფელი“ მრავლობით რიცხვში (სახელობითი ბრუნვა, -ებ სუფიქსით).", answers: [სოფლები], trap: სოფელები}
+  - {id: MO-23, subcategory: plural, prompt: "დაწერე სიტყვა „ქვეყანა“ მრავლობით რიცხვში (სახელობითი ბრუნვა, -ებ სუფიქსით).", answers: [ქვეყნები], trap: ქვეყანები}
+  - {id: MO-24, subcategory: postposition, prompt: "დაწერე სიტყვა „სოფელი“ თანდებულ „-ში“-სთან ერთად (ერთი სიტყვით).", answers: [სოფელში], trap: სოფლში,
+     explanation: "-ში attaches to the dative stem, which keeps the vowel: სოფელში."}

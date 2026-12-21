@@ -1,0 +1,204 @@
+# Cultural and factual knowledge about Georgia, asked in Georgian. Facts were checked against the sources listed
+# per item. Proverb items rely on common usage and are flagged for native-speaker confirmation in the methodology.
+category: culture
+kind: mc
+items:
+  - id: CU-01
+    subcategory: literature
+    prompt: "ვინ არის „ვეფხისტყაოსნის“ ავტორი?"
+    correct: "შოთა რუსთაველი"
+    trap: "ილია ჭავჭავაძე"
+    distractors: ["აკაკი წერეთელი", "ვაჟა-ფშაველა"]
+    sources: ["https://en.wikipedia.org/wiki/The_Knight_in_the_Panther%27s_Skin"]
+  - id: CU-02
+    subcategory: literature
+    prompt: "ვინ დაწერა „კაცია-ადამიანი?!“?"
+    correct: "ილია ჭავჭავაძე"
+    trap: "აკაკი წერეთელი"
+    distractors: ["ნიკოლოზ ბარათაშვილი", "ვაჟა-ფშაველა"]
+    sources: ["https://en.wikipedia.org/wiki/Ilia_Chavchavadze"]
+  - id: CU-03
+    subcategory: art
+    prompt: "ვინ იყო ნიკო ფიროსმანი?"
+    correct: "მხატვარი"
+    trap: "პოეტი"
+    distractors: ["კომპოზიტორი", "არქიტექტორი"]
+    sources: ["https://en.wikipedia.org/wiki/Niko_Pirosmani"]
+  - id: CU-04
+    subcategory: wine
+    prompt: "რა ჰქვია თიხის დიდ ჭურჭელს, რომელშიც ღვინოს ტრადიციულად მიწაში ჩაფლულს აყენებენ?"
+    correct: "ქვევრი"
+    trap: "ყანწი"
+    distractors: ["დოქი", "ჯამი"]
+    sources: ["https://en.wikipedia.org/wiki/Qvevri", "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Georgia"]
+  - id: CU-05
+    subcategory: wine
+    prompt: "რა არის ყანწი?"
+    correct: "ღვინის დასალევი რქა"
+    trap: "ღვინის დასაყენებელი თიხის ჭურჭელი"
+    distractors: ["ხალხური ცეკვა", "საქორწილო სიმღერა"]
+    sources: ["https://en.wikipedia.org/wiki/Drinking_horn"]
+  - id: CU-06
+    subcategory: wine
+    prompt: "რას ნიშნავს „რთველი“?"
+    correct: "ყურძნის კრეფას და ღვინის დაყენების დაწყებას"
+    trap: "სუფრაზე პირველ სადღეგრძელოს"
+    distractors: ["საახალწლო სუფრას", "გაზაფხულის მარხვას"]
+    sources: ["https://en.wikipedia.org/wiki/Georgian_wine"]
+  - id: CU-07
+    subcategory: supra
+    prompt: "ვინ უძღვება ქართულ სუფრას და წარმოთქვამს სადღეგრძელოებს?"
+    correct: "თამადა"
+    trap: "მერიქიფე"
+    distractors: ["მეჯვარე", "მეზობელი"]
+    explanation: "The მერიქიფე pours the wine; the თამადა leads the feast."
+    sources: ["https://en.wikipedia.org/wiki/Tamada"]
+  - id: CU-08
+    subcategory: supra
+    prompt: "რას ნიშნავს სუფრაზე „ალავერდი“?"
+    correct: "სადღეგრძელოს სხვისთვის გადაცემას, რომ მან განავრცოს"
+    trap: "სუფრის ბოლო სადღეგრძელოს"
+    distractors: ["ღვინის დაღვრას", "სუფრიდან ადგომის ნებართვას"]
+    sources: ["https://en.wikipedia.org/wiki/Supra_(feast)"]
+  - id: CU-09
+    subcategory: food
+    prompt: "როგორ მზადდება ჩურჩხელა?"
+    correct: "ძაფზე ასხმულ კაკალს ან თხილს შესქელებულ ყურძნის წვენში (თათარაში) აწობენ"
+    trap: "ყურძნის წვენს ღუმელში აცხობენ ცომთან ერთად"
+    distractors: ["კაკალს თაფლში ხარშავენ და ფილად ჭრიან", "ხმელ ხილს შაქრით ფქვავენ"]
+    sources: ["https://en.wikipedia.org/wiki/Churchkhela"]
+  - id: CU-10
+    subcategory: music
+    prompt: "რით არის განსაკუთრებით ცნობილი ქართული ხალხური სიმღერა, რომელიც იუნესკომ კაცობრიობის არამატერიალურ მემკვიდრეობად აღიარა?"
+    correct: "მრავალხმიანობით"
+    trap: "ერთხმიანი სოლო შესრულებით"
+    distractors: ["მხოლოდ საკრავიანი შესრულებით", "ელექტრონული ჟღერადობით"]
+    sources: ["https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Georgia"]
+  - id: CU-11
+    subcategory: holidays
+    prompt: "რომელ დღეს აღინიშნება საქართველოს დამოუკიდებლობის დღე?"
+    correct: "26 მაისს"
+    trap: "9 აპრილს"
+    distractors: ["3 მარტს", "23 ნოემბერს"]
+    explanation: "9 April is the Day of National Unity, 3 March is Mother's Day, 23 November is St George's Day."
+    sources: ["https://www.nplg.gov.ge/eng/days"]
+  - id: CU-12
+    subcategory: holidays
+    prompt: "რომელ დღეს აღინიშნება შემოდგომის გიორგობა?"
+    correct: "23 ნოემბერს"
+    trap: "6 მაისს"
+    distractors: ["14 ოქტომბერს", "19 იანვარს"]
+    explanation: "There are two Giorgoba days; 6 May is the spring one. 14 October is Svetitskhovloba, 19 January Epiphany."
+    sources: ["https://www.nplg.gov.ge/eng/days"]
+  - id: CU-13
+    subcategory: holidays
+    prompt: "რომელ დღეს აღინიშნება მარიამობა?"
+    correct: "28 აგვისტოს"
+    trap: "14 ოქტომბერს"
+    distractors: ["7 იანვარს", "23 ნოემბერს"]
+    sources: ["https://www.nplg.gov.ge/eng/days"]
+  - id: CU-14
+    subcategory: holidays
+    prompt: "რომელ დღესასწაულს უკავშირდება ალილო?"
+    correct: "შობას"
+    trap: "აღდგომას"
+    distractors: ["ახალ წელს", "მარიამობას"]
+    sources: ["https://en.wikipedia.org/wiki/Alilo"]
+  - id: CU-15
+    subcategory: history
+    prompt: "რომელ წელს მოხდა დიდგორის ბრძოლა?"
+    correct: "1121 წელს"
+    trap: "1089 წელს"
+    distractors: ["1184 წელს", "1801 წელს"]
+    explanation: "1089: David IV's accession; 1184: Tamar's sole reign begins; 1801: annexation by Russia."
+    sources: ["https://en.wikipedia.org/wiki/Battle_of_Didgori"]
+  - id: CU-16
+    subcategory: history
+    prompt: "რომელმა მეფემ გაიმარჯვა დიდგორის ბრძოლაში?"
+    correct: "დავით IV აღმაშენებელმა"
+    trap: "თამარ მეფემ"
+    distractors: ["ერეკლე II-მ", "ვახტანგ გორგასალმა"]
+    sources: ["https://en.wikipedia.org/wiki/Battle_of_Didgori"]
+  - id: CU-17
+    subcategory: history
+    prompt: "რომელი ქალაქი იყო ქართლის (იბერიის) სამეფოს დედაქალაქი თბილისამდე?"
+    correct: "მცხეთა"
+    trap: "ქუთაისი"
+    distractors: ["თელავი", "ბათუმი"]
+    sources: ["https://en.wikipedia.org/wiki/Mtskheta"]
+  - id: CU-18
+    subcategory: geography
+    prompt: "რომელია საქართველოს უმაღლესი მწვერვალი?"
+    correct: "შხარა"
+    trap: "მყინვარწვერი (ყაზბეგი)"
+    distractors: ["უშბა", "თეთნულდი"]
+    sources: ["https://en.wikipedia.org/wiki/Shkhara"]
+  - id: CU-19
+    subcategory: geography
+    prompt: "რომელი მდინარე ჩაედინება თბილისში?"
+    correct: "მტკვარი"
+    trap: "არაგვი"
+    distractors: ["რიონი", "ენგური"]
+    explanation: "The Aragvi joins the Mtkvari upstream, at Mtskheta."
+    sources: ["https://en.wikipedia.org/wiki/Kura_(Caspian_Sea)"]
+  - id: CU-20
+    subcategory: geography
+    prompt: "რომელი ქალაქი მდებარეობს შავი ზღვის სანაპიროზე?"
+    correct: "ბათუმი"
+    trap: "ზუგდიდი"
+    distractors: ["გორი", "თელავი"]
+    sources: ["https://en.wikipedia.org/wiki/Batumi"]
+  - id: CU-21
+    subcategory: geography
+    prompt: "რომელ ქალაქშია სვეტიცხოვლის ტაძარი?"
+    correct: "მცხეთაში"
+    trap: "თბილისში"
+    distractors: ["ქუთაისში", "თელავში"]
+    sources: ["https://en.wikipedia.org/wiki/Svetitskhoveli_Cathedral"]
+  - id: CU-22
+    subcategory: geography
+    prompt: "რომელ ქალაქშია ბაგრატის ტაძარი?"
+    correct: "ქუთაისში"
+    trap: "მცხეთაში"
+    distractors: ["ახალციხეში", "თბილისში"]
+    sources: ["https://en.wikipedia.org/wiki/Bagrati_Cathedral"]
+  - id: CU-23
+    subcategory: language
+    prompt: "რომელ ენათა ოჯახს მიეკუთვნება ქართული ენა?"
+    correct: "ქართველურ ენებს"
+    trap: "ინდოევროპულ ენებს"
+    distractors: ["თურქულ ენებს", "სემიტურ ენებს"]
+    sources: ["https://en.wikipedia.org/wiki/Kartvelian_languages"]
+  - id: CU-24
+    subcategory: language
+    prompt: "ჩამოთვლილთაგან რომელი ენა არ არის ქართველური?"
+    correct: "სომხური"
+    trap: "ლაზური"
+    distractors: ["მეგრული", "სვანური"]
+    sources: ["https://en.wikipedia.org/wiki/Kartvelian_languages"]
+  - id: CU-25
+    subcategory: language
+    prompt: "რამდენი ასოა თანამედროვე ქართულ ანბანში?"
+    correct: "33"
+    trap: "26"
+    distractors: ["38", "40"]
+    sources: ["https://en.wikipedia.org/wiki/Georgian_scripts"]
+  - id: CU-26
+    subcategory: language
+    prompt: "რამდენი თეთრია ერთ ლარში?"
+    correct: "100"
+    trap: "10"
+    distractors: ["1000", "50"]
+    sources: ["https://en.wikipedia.org/wiki/Georgian_lari"]
+  - id: CU-27
+    subcategory: proverbs
+    prompt: "დაასრულე ანდაზა: „ხელი ხელს ბანს, ორივე ...“"
+    correct: "პირს"
+    trap: "ფეხს"
+    distractors: ["თავს", "გულს"]
+  - id: CU-28
+    subcategory: proverbs
+    prompt: "დაასრულე ანდაზა: „ძმა ძმისთვისაო, ...“"
+    correct: "შავი დღისთვისაო"
+    trap: "კარგი დღისთვისაო"
+    distractors: ["დიდი სუფრისთვისაო", "გრძელი გზისთვისაო"]

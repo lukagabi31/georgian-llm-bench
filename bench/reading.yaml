@@ -1,0 +1,47 @@
+# Reading comprehension. Three short original texts written for this benchmark, each with multiple-choice
+# questions. Answers are in the text; traps are details that appear in the text but answer a different question.
+category: reading
+kind: mc
+passages:
+  svaneti: |
+    ნინო და მისი ძმა, დავითი, ზაფხულში სვანეთში წავიდნენ. მესტიაში ისინი სამი დღე დარჩნენ ბებიასთან.
+    პირველ დღეს წვიმდა, ამიტომ მუზეუმში წავიდნენ. მეორე დღეს უშგულამდე ავიდნენ, სადაც ძველი სვანური
+    კოშკები ნახეს. დავითს მთაში სიარული ძალიან მოეწონა. ნინო კი ძალიან დაიღალა და მესამე დღე სახლში გაატარა.
+  hotel: |
+    ძვირფასო სტუმრებო! საუზმეს გთავაზობთ ყოველდღე 08:00-დან 10:30-მდე, პირველ სართულზე. შაბათ-კვირას
+    საუზმე ერთი საათით გვიან სრულდება. აუზი ღიაა 09:00-დან 21:00-მდე, თუმცა ორშაბათობით დასუფთავების გამო
+    დაკეტილია. ოთახის დატოვება საჭიროა 12:00 საათამდე. თუ ოთახის გვიან დატოვება გსურთ, მიმართეთ რეგისტრაციას.
+  alphabet: |
+    ქართული დამწერლობის სამი სახეობა არსებობს: ასომთავრული, ნუსხური და მხედრული. ყველაზე ძველი
+    ასომთავრულია, დღეს კი ყოველდღიურ ცხოვრებაში მხედრულს ვიყენებთ. თანამედროვე ქართულ ანბანში 33 ასოა.
+    2016 წელს ქართული დამწერლობის სამი სახეობის ცოცხალი კულტურა იუნესკოს არამატერიალური კულტურული
+    მემკვიდრეობის სიაში შეიტანეს.
+items:
+  - {id: RE-01, subcategory: detail, passage: svaneti, prompt: "სად დარჩნენ ნინო და დავითი მესტიაში?",
+     correct: "ბებიასთან", trap: "მუზეუმთან", distractors: ["სასტუმროში", "მეგობართან"]}
+  - {id: RE-02, subcategory: cause, passage: svaneti, prompt: "რატომ წავიდნენ პირველ დღეს მუზეუმში?",
+     correct: "იმიტომ, რომ წვიმდა", trap: "იმიტომ, რომ დაიღალნენ", distractors: ["იმიტომ, რომ ბებიამ სთხოვა", "იმიტომ, რომ უშგული დაკეტილი იყო"]}
+  - {id: RE-03, subcategory: detail, passage: svaneti, prompt: "რა ნახეს უშგულში?",
+     correct: "ძველი სვანური კოშკები", trap: "ბებიის სახლი", distractors: ["დიდი ტბა", "ახალი მუზეუმი"]}
+  - {id: RE-04, subcategory: inference, passage: svaneti, prompt: "ვის მოეწონა მთაში სიარული ტექსტის მიხედვით?",
+     correct: "მხოლოდ დავითს", trap: "ორივეს, ნინოსაც და დავითსაც", distractors: ["მხოლოდ ნინოს", "ბებიას"],
+     explanation: "Inversion: მოეწონა takes a dative experiencer (დავითს). Only David is said to like it."}
+  - {id: RE-05, subcategory: inference, passage: svaneti, prompt: "როგორ გაატარა ნინომ მესამე დღე?",
+     correct: "სახლში დარჩა", trap: "მთაში ილაშქრა", distractors: ["მუზეუმში წავიდა", "თბილისში დაბრუნდა"]}
+  - {id: RE-06, subcategory: arithmetic, passage: hotel, prompt: "შაბათს რომელ საათამდეა საუზმე?",
+     correct: "11:30-მდე", trap: "10:30-მდე", distractors: ["09:30-მდე", "12:00-მდე"],
+     explanation: "Weekday end 10:30 plus one hour on weekends."}
+  - {id: RE-07, subcategory: detail, passage: hotel, prompt: "რომელ დღეს არის აუზი დაკეტილი?",
+     correct: "ორშაბათს", trap: "კვირას", distractors: ["შაბათს", "ხუთშაბათს"]}
+  - {id: RE-08, subcategory: instruction, passage: hotel, prompt: "რა უნდა გააკეთოს სტუმარმა, თუ ოთახის 12:00-ის შემდეგ დატოვება სურს?",
+     correct: "მიმართოს რეგისტრაციას", trap: "ოთახი 12:00-მდე დატოვოს", distractors: ["დაურეკოს მენეჯერს", "გასაღები ოთახში დატოვოს"]}
+  - {id: RE-09, subcategory: detail, passage: hotel, prompt: "სად არის საუზმე?",
+     correct: "პირველ სართულზე", trap: "აუზთან", distractors: ["მეორე სართულზე", "ოთახებში"]}
+  - {id: RE-10, subcategory: detail, passage: alphabet, prompt: "რომელ დამწერლობას ვიყენებთ დღეს ყოველდღიურ ცხოვრებაში?",
+     correct: "მხედრულს", trap: "ასომთავრულს", distractors: ["ნუსხურს", "ლათინურს"]}
+  - {id: RE-11, subcategory: detail, passage: alphabet, prompt: "რომელია ტექსტის მიხედვით ყველაზე ძველი დამწერლობა?",
+     correct: "ასომთავრული", trap: "მხედრული", distractors: ["ნუსხური", "სამივე ერთდროულად გაჩნდა"]}
+  - {id: RE-12, subcategory: detail, passage: alphabet, prompt: "რომელ წელს შეიტანეს ქართული დამწერლობა იუნესკოს სიაში?",
+     correct: "2016 წელს", trap: "2013 წელს", distractors: ["2001 წელს", "2008 წელს"]}
+  - {id: RE-13, subcategory: detail, passage: alphabet, prompt: "რამდენი ასოა თანამედროვე ქართულ ანბანში?",
+     correct: "33", trap: "26", distractors: ["38", "30"]}

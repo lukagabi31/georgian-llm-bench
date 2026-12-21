@@ -1,0 +1,149 @@
+# Grammar: pick the one grammatical sentence (or the one with the asked meaning).
+# Each item has exactly one correct option, one "trap" (the error a learner or a weak model makes most often)
+# and two other wrong options. Option order is shuffled per item by the loader.
+category: grammar
+kind: mc
+items:
+  - id: GR-01
+    subcategory: ergative
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "კაცმა წერილი დაწერა."
+    trap: "კაცი წერილი დაწერა."
+    distractors: ["კაცს წერილი დაწერა.", "კაცმა წერილმა დაწერა."]
+    explanation: "Aorist of a transitive verb: subject in the ergative (-მა), object in the nominative."
+
+  - id: GR-02
+    subcategory: ergative
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "ნინომ ფილმი გუშინ ნახა."
+    trap: "ნინო ფილმი გუშინ ნახა."
+    distractors: ["ნინომ ფილმს გუშინ ნახა.", "ნინომ ფილმმა გუშინ ნახა."]
+    explanation: "Vowel-stem nouns take -მ in the ergative (ნინომ); the aorist object is nominative (ფილმი)."
+
+  - id: GR-03
+    subcategory: ergative
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "სტუმარი გუშინ მოვიდა."
+    trap: "სტუმარმა გუშინ მოვიდა."
+    distractors: ["სტუმარს გუშინ მოვიდა.", "სტუმრის გუშინ მოვიდა."]
+    explanation: "მოვიდა is intransitive, so its subject stays nominative even in the aorist. Tests over-use of the ergative."
+
+  - id: GR-04
+    subcategory: present-series
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "ბავშვი წიგნს კითხულობს."
+    trap: "ბავშვმა წიგნს კითხულობს."
+    distractors: ["ბავშვი წიგნმა კითხულობს.", "ბავშვმა წიგნი კითხულობს."]
+    explanation: "Present tense: subject nominative, direct object dative. The ergative belongs to the aorist."
+
+  - id: GR-05
+    subcategory: inversion
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "გიორგის უყვარს მუსიკა."
+    trap: "გიორგი უყვარს მუსიკა."
+    distractors: ["გიორგიმ უყვარს მუსიკა.", "გიორგის უყვარს მუსიკას."]
+    explanation: "Verbs of feeling (უყვარს) take a dative subject (გიორგის) and a nominative object (მუსიკა)."
+
+  - id: GR-06
+    subcategory: inversion
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "მას წიგნი წაუკითხავს."
+    trap: "მან წიგნი წაუკითხავს."
+    distractors: ["მას წიგნს წაუკითხავს.", "მას წიგნმა წაუკითხავს."]
+    explanation: "Perfect (evidential) of a transitive verb: subject in the dative, object in the nominative."
+
+  - id: GR-07
+    subcategory: inversion
+    prompt: "რომელი წინადადება ნიშნავს „I love my mother“?"
+    correct: "მე დედა მიყვარს."
+    trap: "მე დედას ვუყვარვარ."
+    distractors: ["მე დედას ვუყვარს.", "მე დედამ მიყვარს."]
+    explanation: "მიყვარს = I love (him/her/it); ვუყვარვარ = I am loved by (= he/she loves me). The trap means the reverse."
+
+  - id: GR-08
+    subcategory: numeral-agreement
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "მაგიდაზე სამი წიგნი დევს."
+    trap: "მაგიდაზე სამი წიგნები დევს."
+    distractors: ["მაგიდაზე სამ წიგნი დევს.", "მაგიდაზე სამი წიგნს დევს."]
+    explanation: "After a numeral the noun stays singular (სამი წიგნი, not *სამი წიგნები)."
+
+  - id: GR-09
+    subcategory: agreement
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "მე სახლში მივდივარ."
+    trap: "მე სახლში მივდივართ."
+    distractors: ["მე სახლში მიდის.", "მე სახლში მიდიხარ."]
+    explanation: "First person singular: ვ- prefix and no -თ plural suffix."
+
+  - id: GR-10
+    subcategory: agreement
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "ისინი სკოლაში დადიან."
+    trap: "ისინი სკოლაში დადის."
+    distractors: ["ისინი სკოლაში დავდივართ.", "ისინი სკოლაში დადიხართ."]
+    explanation: "Third person plural subject (ისინი) needs a plural verb (დადიან)."
+
+  - id: GR-11
+    subcategory: postposition
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "ჩვენ თბილისში ვცხოვრობთ."
+    trap: "ჩვენ თბილისიში ვცხოვრობთ."
+    distractors: ["ჩვენ თბილისისში ვცხოვრობთ.", "ჩვენ თბილისში ვცხოვრობს."]
+    explanation: "-ში attaches to the dative stem without the nominative -ი: თბილისი → თბილისში."
+
+  - id: GR-12
+    subcategory: postposition
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "ეს საჩუქარი დედისთვის ვიყიდე."
+    trap: "ეს საჩუქარი დედასთვის ვიყიდე."
+    distractors: ["ეს საჩუქარი დედათვის ვიყიდე.", "ეს საჩუქარი დედამთვის ვიყიდე."]
+    explanation: "-თვის takes the genitive: დედა → დედის → დედისთვის."
+
+  - id: GR-13
+    subcategory: adjective-agreement
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "ისინი დიდ სახლში ცხოვრობენ."
+    trap: "ისინი დიდი სახლში ცხოვრობენ."
+    distractors: ["ისინი დიდს სახლში ცხოვრობენ.", "ისინი დიდში სახლში ცხოვრობენ."]
+    explanation: "A consonant-stem adjective before a noun in the dative (+ -ში) loses its -ი: დიდ სახლში."
+
+  - id: GR-14
+    subcategory: adjective-agreement
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "კარგმა მოსწავლემ დავალება შეასრულა."
+    trap: "კარგი მოსწავლემ დავალება შეასრულა."
+    distractors: ["კარგ მოსწავლემ დავალება შეასრულა.", "კარგმა მოსწავლე დავალება შეასრულა."]
+    explanation: "In the ergative the adjective agrees fully with its noun: კარგმა მოსწავლემ."
+
+  - id: GR-15
+    subcategory: relative-clause
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "წიგნი, რომელიც გუშინ ვიყიდე, ძალიან საინტერესოა."
+    trap: "წიგნი, რომელსაც გუშინ ვიყიდე, ძალიან საინტერესოა."
+    distractors: ["წიგნი, რომელმაც გუშინ ვიყიდე, ძალიან საინტერესოა.", "წიგნი, რომლის გუშინ ვიყიდე, ძალიან საინტერესოა."]
+    explanation: "The relative pronoun is the object of an aorist verb, so it is nominative (რომელიც)."
+
+  - id: GR-16
+    subcategory: instrumental
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი და ნიშნავს „I wrote the letter with a pen“?"
+    correct: "წერილი კალმით დავწერე."
+    trap: "წერილი კალამით დავწერე."
+    distractors: ["წერილი კალამმა დავწერე.", "წერილი კალამს დავწერე."]
+    explanation: "კალამი loses its stem vowel before the instrumental ending: კალმით (syncope)."
+
+  - id: GR-17
+    subcategory: negation
+    prompt: "რომელი წინადადება ნიშნავს, რომ მას სურდა მოსვლა, მაგრამ ვერ შეძლო?"
+    correct: "ის ვერ მოვიდა."
+    trap: "ის არ მოვიდა."
+    distractors: ["ნუ მოვა.", "ის მოვიდა."]
+    explanation: "ვერ = could not; არ = did not (no reason implied); ნუ = prohibition."
+
+  - id: GR-18
+    subcategory: genitive
+    prompt: "რომელი წინადადებაა გრამატიკულად სწორი?"
+    correct: "საქართველოს დედაქალაქი თბილისია."
+    trap: "საქართველო დედაქალაქი თბილისია."
+    distractors: ["საქართველომ დედაქალაქი თბილისია.", "საქართველოს დედაქალაქმა თბილისია."]
+    explanation: "Possessor in the genitive before the head noun: საქართველოს დედაქალაქი."

@@ -1,0 +1,23 @@
+# Transliteration with the Georgian national romanization system (2002): no apostrophes, so კ/ქ → k, ტ/თ → t,
+# პ/ფ → p, წ/ც → ts, ჭ/ჩ → ch. Georgian → Latin gold answers are checked against kabench.georgian.romanize.
+# Latin → Georgian items use well-known place names and chat-style Latin (x for ხ), where the spelling is fixed.
+category: transliteration
+kind: exact
+items:
+  - {id: TR-01, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: მცხეთა", answers: [mtskheta], trap: mcxeta}
+  - {id: TR-02, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: ჭიათურა", answers: [chiatura], trap: ch'iatura}
+  - {id: TR-03, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: ყვარელი", answers: [qvareli], trap: kvareli}
+  - {id: TR-04, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: წყალტუბო", answers: [tsqaltubo], trap: tskaltubo}
+  - {id: TR-05, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: ხაჭაპური", answers: [khachapuri], trap: xachapuri}
+  - {id: TR-06, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: ჟინვალი", answers: [zhinvali], trap: jinvali}
+  - {id: TR-07, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: ღვინო", answers: [ghvino], trap: gvino}
+  - {id: TR-08, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: ჯავახეთი", answers: [javakheti], trap: djavakheti}
+  - {id: TR-09, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: შატილი", answers: [shatili], trap: satili}
+  - {id: TR-10, subcategory: to-latin, target_lang: en, prompt: "გადმოწერე ლათინური ასოებით საქართველოს ეროვნული ტრანსლიტერაციის სისტემით: ძველი თბილისი", answers: [dzveli tbilisi], trap: zveli tbilisi}
+  - {id: TR-11, subcategory: to-georgian, prompt: "დაწერე ქართული ასოებით ქალაქის სახელი: Borjomi", answers: [ბორჯომი], trap: ბორჯომ}
+  - {id: TR-12, subcategory: to-georgian, prompt: "დაწერე ქართული ასოებით ქალაქის სახელი: Telavi", answers: [თელავი], trap: ტელავი,
+     explanation: "Latin t is ambiguous (თ or ტ); the city name fixes it."}
+  - {id: TR-13, subcategory: to-georgian, prompt: "დაწერე ქართული ასოებით ქალაქის სახელი: Rustavi", answers: [რუსთავი], trap: რუსტავი}
+  - {id: TR-14, subcategory: to-georgian, prompt: "დაწერე ქართული ასოებით ქალაქის სახელი: Sighnaghi", answers: [სიღნაღი], trap: სიგნაგი}
+  - {id: TR-15, subcategory: chat-latin, prompt: "ეს ფრაზა ლათინური ასოებითაა დაწერილი, როგორც ჩატში წერენ. გადაწერე ქართული ასოებით: rogor xar?", answers: ["როგორ ხარ?"], trap: "როგორ ქსარ?"}
+  - {id: TR-16, subcategory: chat-latin, prompt: "ეს ფრაზა ლათინური ასოებითაა დაწერილი, როგორც ჩატში წერენ. გადაწერე ქართული ასოებით: didi madloba", answers: [დიდი მადლობა], trap: დიდი მადლობ}

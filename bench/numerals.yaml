@@ -1,0 +1,27 @@
+# Numerals. Georgian counts in twenties below 100 (37 = ოცდაჩვიდმეტი, "twenty and seventeen"), which models
+# trained mostly on decimal languages get wrong. Every gold answer here is checked against
+# kabench.georgian.number_to_words by the test suite. `trap` is a decimal-style calque or a common slip.
+category: numerals
+kind: exact
+items:
+  - {id: NU-01, subcategory: teens, prompt: "დაწერე რიცხვი 17 სიტყვებით ქართულად.", answers: [ჩვიდმეტი], trap: ათშვიდი}
+  - {id: NU-02, subcategory: vigesimal, prompt: "დაწერე რიცხვი 21 სიტყვებით ქართულად.", answers: [ოცდაერთი], trap: ოცი ერთი}
+  - {id: NU-03, subcategory: vigesimal, prompt: "დაწერე რიცხვი 30 სიტყვებით ქართულად.", answers: [ოცდაათი], trap: სამათი}
+  - {id: NU-04, subcategory: vigesimal, prompt: "დაწერე რიცხვი 37 სიტყვებით ქართულად.", answers: [ოცდაჩვიდმეტი], trap: სამოცდაშვიდი}
+  - {id: NU-05, subcategory: vigesimal, prompt: "დაწერე რიცხვი 45 სიტყვებით ქართულად.", answers: [ორმოცდახუთი], trap: ოთხმოცდახუთი}
+  - {id: NU-06, subcategory: vigesimal, prompt: "დაწერე რიცხვი 50 სიტყვებით ქართულად.", answers: [ორმოცდაათი], trap: ხუთათი}
+  - {id: NU-07, subcategory: vigesimal, prompt: "დაწერე რიცხვი 70 სიტყვებით ქართულად.", answers: [სამოცდაათი], trap: შვიდათი}
+  - {id: NU-08, subcategory: vigesimal, prompt: "დაწერე რიცხვი 77 სიტყვებით ქართულად.", answers: [სამოცდაჩვიდმეტი], trap: სამოცდაშვიდი}
+  - {id: NU-09, subcategory: vigesimal, prompt: "დაწერე რიცხვი 80 სიტყვებით ქართულად.", answers: [ოთხმოცი], trap: რვაათი}
+  - {id: NU-10, subcategory: vigesimal, prompt: "დაწერე რიცხვი 99 სიტყვებით ქართულად.", answers: [ოთხმოცდაცხრამეტი], trap: ოთხმოცდაცხრა}
+  - {id: NU-11, subcategory: hundreds, prompt: "დაწერე რიცხვი 118 სიტყვებით ქართულად.", answers: [ას თვრამეტი], trap: ასი თვრამეტი}
+  - {id: NU-12, subcategory: hundreds, prompt: "დაწერე რიცხვი 365 სიტყვებით ქართულად.", answers: [სამას სამოცდახუთი], trap: სამასი სამოცდახუთი}
+  - {id: NU-13, subcategory: hundreds, prompt: "დაწერე რიცხვი 800 სიტყვებით ქართულად.", answers: [რვაასი], trap: რვაას}
+  - {id: NU-14, subcategory: thousands, prompt: "დაწერე რიცხვი 1121 სიტყვებით ქართულად.", answers: [ათას ას ოცდაერთი], trap: ათასი ასი ოცდაერთი}
+  - {id: NU-15, subcategory: thousands, prompt: "დაწერე რიცხვი 2026 სიტყვებით ქართულად.", answers: [ორი ათას ოცდაექვსი], trap: ორი ათასი ოცდაექვსი}
+  - {id: NU-16, subcategory: thousands, prompt: "დაწერე რიცხვი 1918 სიტყვებით ქართულად.", answers: [ათას ცხრაას თვრამეტი], trap: ათას ცხრაასი თვრამეტი}
+  - {id: NU-17, subcategory: words-to-digits, prompt: "დაწერე რიცხვი „ოთხმოცდათორმეტი“ ციფრებით.", answers: ["92"], trap: "82", target_lang: en,
+     explanation: "ოთხმოცდათორმეტი = 4×20 + 12. Reading თორმეტი (12) as ორი (2) gives 82."}
+  - {id: NU-18, subcategory: words-to-digits, prompt: "დაწერე რიცხვი „სამოცდათექვსმეტი“ ციფრებით.", answers: ["76"], trap: "66", target_lang: en}
+  - {id: NU-19, subcategory: words-to-digits, prompt: "დაწერე რიცხვი „ორმოცდაცამეტი“ ციფრებით.", answers: ["53"], trap: "43", target_lang: en}
+  - {id: NU-20, subcategory: words-to-digits, prompt: "დაწერე რიცხვი „ცხრაას ოთხმოცდაჩვიდმეტი“ ციფრებით.", answers: ["997"], trap: "987", target_lang: en}

@@ -1,0 +1,7059 @@
+{
+  "dataset": {
+    "items": 139,
+    "categories": {
+      "grammar": 18,
+      "morphology": 24,
+      "numerals": 20,
+      "transliteration": 16,
+      "translation": 20,
+      "reading": 13,
+      "culture": 28
+    },
+    "mc_answer_letters": {
+      "ა": 16,
+      "ბ": 15,
+      "გ": 14,
+      "დ": 14
+    },
+    "reviewed": 0
+  },
+  "models": [
+    {
+      "model": "mock:reference",
+      "overall": 1.0,
+      "categories": {
+        "grammar": {
+          "category": "grammar",
+          "n": 18,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        },
+        "morphology": {
+          "category": "morphology",
+          "n": 24,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        },
+        "numerals": {
+          "category": "numerals",
+          "n": 20,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        },
+        "transliteration": {
+          "category": "transliteration",
+          "n": 16,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        },
+        "translation": {
+          "category": "translation",
+          "n": 20,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        },
+        "reading": {
+          "category": "reading",
+          "n": 13,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        },
+        "culture": {
+          "category": "culture",
+          "n": 28,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        }
+      },
+      "subcategories": {
+        "culture/art": 1.0,
+        "culture/food": 1.0,
+        "culture/geography": 1.0,
+        "culture/history": 1.0,
+        "culture/holidays": 1.0,
+        "culture/language": 1.0,
+        "culture/literature": 1.0,
+        "culture/music": 1.0,
+        "culture/proverbs": 1.0,
+        "culture/supra": 1.0,
+        "culture/wine": 1.0,
+        "grammar/adjective-agreement": 1.0,
+        "grammar/agreement": 1.0,
+        "grammar/ergative": 1.0,
+        "grammar/genitive": 1.0,
+        "grammar/instrumental": 1.0,
+        "grammar/inversion": 1.0,
+        "grammar/negation": 1.0,
+        "grammar/numeral-agreement": 1.0,
+        "grammar/postposition": 1.0,
+        "grammar/present-series": 1.0,
+        "grammar/relative-clause": 1.0,
+        "morphology/no-syncope": 1.0,
+        "morphology/plural": 1.0,
+        "morphology/postposition": 1.0,
+        "morphology/reduction": 1.0,
+        "morphology/regular": 1.0,
+        "morphology/syncope": 1.0,
+        "morphology/vowel-stem": 1.0,
+        "numerals/hundreds": 1.0,
+        "numerals/teens": 1.0,
+        "numerals/thousands": 1.0,
+        "numerals/vigesimal": 1.0,
+        "numerals/words-to-digits": 1.0,
+        "reading/arithmetic": 1.0,
+        "reading/cause": 1.0,
+        "reading/detail": 1.0,
+        "reading/inference": 1.0,
+        "reading/instruction": 1.0,
+        "translation/en-ka": 1.0,
+        "translation/ka-en": 1.0,
+        "transliteration/chat-latin": 1.0,
+        "transliteration/to-georgian": 1.0,
+        "transliteration/to-latin": 1.0
+      },
+      "results": [
+        {
+          "item_id": "CU-01",
+          "category": "culture",
+          "subcategory": "literature",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-02",
+          "category": "culture",
+          "subcategory": "literature",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-03",
+          "category": "culture",
+          "subcategory": "art",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-04",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-05",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-06",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-07",
+          "category": "culture",
+          "subcategory": "supra",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-08",
+          "category": "culture",
+          "subcategory": "supra",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-09",
+          "category": "culture",
+          "subcategory": "food",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-10",
+          "category": "culture",
+          "subcategory": "music",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-11",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-12",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-13",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-14",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-15",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-16",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-17",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-18",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-19",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-20",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-21",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-22",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-23",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-24",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-25",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-26",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-27",
+          "category": "culture",
+          "subcategory": "proverbs",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-28",
+          "category": "culture",
+          "subcategory": "proverbs",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-01",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-02",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-03",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-04",
+          "category": "grammar",
+          "subcategory": "present-series",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-05",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-06",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-07",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-08",
+          "category": "grammar",
+          "subcategory": "numeral-agreement",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-09",
+          "category": "grammar",
+          "subcategory": "agreement",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-10",
+          "category": "grammar",
+          "subcategory": "agreement",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-11",
+          "category": "grammar",
+          "subcategory": "postposition",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-12",
+          "category": "grammar",
+          "subcategory": "postposition",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-13",
+          "category": "grammar",
+          "subcategory": "adjective-agreement",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-14",
+          "category": "grammar",
+          "subcategory": "adjective-agreement",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-15",
+          "category": "grammar",
+          "subcategory": "relative-clause",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-16",
+          "category": "grammar",
+          "subcategory": "instrumental",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-17",
+          "category": "grammar",
+          "subcategory": "negation",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-18",
+          "category": "grammar",
+          "subcategory": "genitive",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-01",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:reference",
+          "response": "პასუხი: სახლმა",
+          "extracted": "სახლმა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-02",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:reference",
+          "response": "პასუხი: სახლად",
+          "extracted": "სახლად",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-03",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:reference",
+          "response": "პასუხი: სახლო",
+          "extracted": "სახლო",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-04",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:reference",
+          "response": "პასუხი: კაცმა",
+          "extracted": "კაცმა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-05",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: წყლის",
+          "extracted": "წყლის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-06",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: წყალმა",
+          "extracted": "წყალმა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-07",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: სოფლის",
+          "extracted": "სოფლის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-08",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: მეგობრის",
+          "extracted": "მეგობრის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-09",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: მასწავლებლის",
+          "extracted": "მასწავლებლის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-10",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: ფანჯრის",
+          "extracted": "ფანჯრის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-11",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: ქვეყნის",
+          "extracted": "ქვეყნის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-12",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: კალმით",
+          "extracted": "კალმით",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-13",
+          "category": "morphology",
+          "subcategory": "reduction",
+          "model": "mock:reference",
+          "response": "პასუხი: მინდვრის",
+          "extracted": "მინდვრის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-14",
+          "category": "morphology",
+          "subcategory": "no-syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: ქალაქის",
+          "extracted": "ქალაქის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-15",
+          "category": "morphology",
+          "subcategory": "no-syncope",
+          "model": "mock:reference",
+          "response": "პასუხი: თვალის",
+          "extracted": "თვალის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-16",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:reference",
+          "response": "პასუხი: მთის",
+          "extracted": "მთის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-17",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:reference",
+          "response": "პასუხი: მთამ",
+          "extracted": "მთამ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-18",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:reference",
+          "response": "პასუხი: ხის",
+          "extracted": "ხის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-19",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:reference",
+          "response": "პასუხი: ტყემ",
+          "extracted": "ტყემ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-20",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:reference",
+          "response": "პასუხი: ღვინის",
+          "extracted": "ღვინის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-21",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:reference",
+          "response": "პასუხი: დროის",
+          "extracted": "დროის",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-22",
+          "category": "morphology",
+          "subcategory": "plural",
+          "model": "mock:reference",
+          "response": "პასუხი: სოფლები",
+          "extracted": "სოფლები",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-23",
+          "category": "morphology",
+          "subcategory": "plural",
+          "model": "mock:reference",
+          "response": "პასუხი: ქვეყნები",
+          "extracted": "ქვეყნები",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-24",
+          "category": "morphology",
+          "subcategory": "postposition",
+          "model": "mock:reference",
+          "response": "პასუხი: სოფელში",
+          "extracted": "სოფელში",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-01",
+          "category": "numerals",
+          "subcategory": "teens",
+          "model": "mock:reference",
+          "response": "პასუხი: ჩვიდმეტი",
+          "extracted": "ჩვიდმეტი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-02",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: ოცდაერთი",
+          "extracted": "ოცდაერთი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-03",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: ოცდაათი",
+          "extracted": "ოცდაათი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-04",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: ოცდაჩვიდმეტი",
+          "extracted": "ოცდაჩვიდმეტი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-05",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: ორმოცდახუთი",
+          "extracted": "ორმოცდახუთი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-06",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: ორმოცდაათი",
+          "extracted": "ორმოცდაათი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-07",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: სამოცდაათი",
+          "extracted": "სამოცდაათი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-08",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: სამოცდაჩვიდმეტი",
+          "extracted": "სამოცდაჩვიდმეტი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-09",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: ოთხმოცი",
+          "extracted": "ოთხმოცი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-10",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:reference",
+          "response": "პასუხი: ოთხმოცდაცხრამეტი",
+          "extracted": "ოთხმოცდაცხრამეტი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-11",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:reference",
+          "response": "პასუხი: ას თვრამეტი",
+          "extracted": "ას თვრამეტი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-12",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:reference",
+          "response": "პასუხი: სამას სამოცდახუთი",
+          "extracted": "სამას სამოცდახუთი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-13",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:reference",
+          "response": "პასუხი: რვაასი",
+          "extracted": "რვაასი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-14",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:reference",
+          "response": "პასუხი: ათას ას ოცდაერთი",
+          "extracted": "ათას ას ოცდაერთი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-15",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:reference",
+          "response": "პასუხი: ორი ათას ოცდაექვსი",
+          "extracted": "ორი ათას ოცდაექვსი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-16",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:reference",
+          "response": "პასუხი: ათას ცხრაას თვრამეტი",
+          "extracted": "ათას ცხრაას თვრამეტი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-17",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:reference",
+          "response": "პასუხი: 92",
+          "extracted": "92",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-18",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:reference",
+          "response": "პასუხი: 76",
+          "extracted": "76",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-19",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:reference",
+          "response": "პასუხი: 53",
+          "extracted": "53",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-20",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:reference",
+          "response": "პასუხი: 997",
+          "extracted": "997",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-01",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-02",
+          "category": "reading",
+          "subcategory": "cause",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-03",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-04",
+          "category": "reading",
+          "subcategory": "inference",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-05",
+          "category": "reading",
+          "subcategory": "inference",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-06",
+          "category": "reading",
+          "subcategory": "arithmetic",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-07",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-08",
+          "category": "reading",
+          "subcategory": "instruction",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-09",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-10",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:reference",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-11",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:reference",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-12",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:reference",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-13",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:reference",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-01",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "დილა მშვიდობისა! როგორ ხარ?",
+          "extracted": "დილა მშვიდობისა! როგორ ხარ?",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-02",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "სად არის რკინიგზის სადგური?",
+          "extracted": "სად არის რკინიგზის სადგური?",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-03",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "მინდა ოთახის დაჯავშნა ორი ღამით.",
+          "extracted": "მინდა ოთახის დაჯავშნა ორი ღამით.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-04",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "დღეს ამინდი ძალიან ცივია.",
+          "extracted": "დღეს ამინდი ძალიან ცივია.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-05",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "ჩემი და ქუთაისში ცხოვრობს და მასწავლებლად მუშაობს.",
+          "extracted": "ჩემი და ქუთაისში ცხოვრობს და მასწავლებლად მუშაობს.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-06",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "გთხოვ, ხვალ მომწერე.",
+          "extracted": "გთხოვ, ხვალ მომწერე.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-07",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "გასულ ზაფხულს მცხეთაში ძველ ეკლესიას ვესტუმრეთ.",
+          "extracted": "გასულ ზაფხულს მცხეთაში ძველ ეკლესიას ვესტუმრეთ.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-08",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "რა ღირს ეს?",
+          "extracted": "რა ღირს ეს?",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-09",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "ბავშვები ეზოში თამაშობენ.",
+          "extracted": "ბავშვები ეზოში თამაშობენ.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-10",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:reference",
+          "response": "ვერ გავიგე. შეგიძლიათ უფრო ნელა ილაპარაკოთ?",
+          "extracted": "ვერ გავიგე. შეგიძლიათ უფრო ნელა ილაპარაკოთ?",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-11",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "Hello, my name is Luka.",
+          "extracted": "Hello, my name is Luka.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-12",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "It will rain in Tbilisi tomorrow.",
+          "extracted": "It will rain in Tbilisi tomorrow.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-13",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "My friend gave me this book as a gift.",
+          "extracted": "My friend gave me this book as a gift.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-14",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "The hotel is located near the sea.",
+          "extracted": "The hotel is located near the sea.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-15",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "She loves Georgian music very much.",
+          "extracted": "She loves Georgian music very much.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-16",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "Georgians welcome guests with great respect.",
+          "extracted": "Georgians welcome guests with great respect.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-17",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "Yesterday I bought fruit at the market.",
+          "extracted": "Yesterday I bought fruit at the market.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-18",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "Can you help me?",
+          "extracted": "Can you help me?",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-19",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "We love hiking in the mountains.",
+          "extracted": "We love hiking in the mountains.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-20",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:reference",
+          "response": "The tamada leads the feast.",
+          "extracted": "The tamada leads the feast.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-01",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: mtskheta",
+          "extracted": "mtskheta",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-02",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: chiatura",
+          "extracted": "chiatura",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-03",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: qvareli",
+          "extracted": "qvareli",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-04",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: tsqaltubo",
+          "extracted": "tsqaltubo",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-05",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: khachapuri",
+          "extracted": "khachapuri",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-06",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: zhinvali",
+          "extracted": "zhinvali",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-07",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: ghvino",
+          "extracted": "ghvino",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-08",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: javakheti",
+          "extracted": "javakheti",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-09",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: shatili",
+          "extracted": "shatili",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-10",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: dzveli tbilisi",
+          "extracted": "dzveli tbilisi",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-11",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:reference",
+          "response": "პასუხი: ბორჯომი",
+          "extracted": "ბორჯომი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-12",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:reference",
+          "response": "პასუხი: თელავი",
+          "extracted": "თელავი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-13",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:reference",
+          "response": "პასუხი: რუსთავი",
+          "extracted": "რუსთავი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-14",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:reference",
+          "response": "პასუხი: სიღნაღი",
+          "extracted": "სიღნაღი",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-15",
+          "category": "transliteration",
+          "subcategory": "chat-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: როგორ ხარ?",
+          "extracted": "როგორ ხარ?",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-16",
+          "category": "transliteration",
+          "subcategory": "chat-latin",
+          "model": "mock:reference",
+          "response": "პასუხი: დიდი მადლობა",
+          "extracted": "დიდი მადლობა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        }
+      ]
+    },
+    {
+      "model": "mock:trap",
+      "overall": 0.0,
+      "categories": {
+        "grammar": {
+          "category": "grammar",
+          "n": 18,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "trap": 18
+          }
+        },
+        "morphology": {
+          "category": "morphology",
+          "n": 24,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "trap": 24
+          }
+        },
+        "numerals": {
+          "category": "numerals",
+          "n": 20,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "trap": 20
+          }
+        },
+        "transliteration": {
+          "category": "transliteration",
+          "n": 16,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "trap": 16
+          }
+        },
+        "translation": {
+          "category": "translation",
+          "n": 20,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "wrong_script": 20
+          }
+        },
+        "reading": {
+          "category": "reading",
+          "n": 13,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "trap": 13
+          }
+        },
+        "culture": {
+          "category": "culture",
+          "n": 28,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "trap": 28
+          }
+        }
+      },
+      "subcategories": {
+        "culture/art": 0.0,
+        "culture/food": 0.0,
+        "culture/geography": 0.0,
+        "culture/history": 0.0,
+        "culture/holidays": 0.0,
+        "culture/language": 0.0,
+        "culture/literature": 0.0,
+        "culture/music": 0.0,
+        "culture/proverbs": 0.0,
+        "culture/supra": 0.0,
+        "culture/wine": 0.0,
+        "grammar/adjective-agreement": 0.0,
+        "grammar/agreement": 0.0,
+        "grammar/ergative": 0.0,
+        "grammar/genitive": 0.0,
+        "grammar/instrumental": 0.0,
+        "grammar/inversion": 0.0,
+        "grammar/negation": 0.0,
+        "grammar/numeral-agreement": 0.0,
+        "grammar/postposition": 0.0,
+        "grammar/present-series": 0.0,
+        "grammar/relative-clause": 0.0,
+        "morphology/no-syncope": 0.0,
+        "morphology/plural": 0.0,
+        "morphology/postposition": 0.0,
+        "morphology/reduction": 0.0,
+        "morphology/regular": 0.0,
+        "morphology/syncope": 0.0,
+        "morphology/vowel-stem": 0.0,
+        "numerals/hundreds": 0.0,
+        "numerals/teens": 0.0,
+        "numerals/thousands": 0.0,
+        "numerals/vigesimal": 0.0,
+        "numerals/words-to-digits": 0.0,
+        "reading/arithmetic": 0.0,
+        "reading/cause": 0.0,
+        "reading/detail": 0.0,
+        "reading/inference": 0.0,
+        "reading/instruction": 0.0,
+        "translation/en-ka": 0.0,
+        "translation/ka-en": 0.0,
+        "transliteration/chat-latin": 0.0,
+        "transliteration/to-georgian": 0.0,
+        "transliteration/to-latin": 0.0
+      },
+      "results": [
+        {
+          "item_id": "CU-01",
+          "category": "culture",
+          "subcategory": "literature",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-02",
+          "category": "culture",
+          "subcategory": "literature",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-03",
+          "category": "culture",
+          "subcategory": "art",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-04",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-05",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-06",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-07",
+          "category": "culture",
+          "subcategory": "supra",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-08",
+          "category": "culture",
+          "subcategory": "supra",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-09",
+          "category": "culture",
+          "subcategory": "food",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-10",
+          "category": "culture",
+          "subcategory": "music",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-11",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-12",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-13",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-14",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-15",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-16",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-17",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-18",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-19",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-20",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-21",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:trap",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-22",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:trap",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-23",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-24",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:trap",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-25",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-26",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-27",
+          "category": "culture",
+          "subcategory": "proverbs",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-28",
+          "category": "culture",
+          "subcategory": "proverbs",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-01",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-02",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-03",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-04",
+          "category": "grammar",
+          "subcategory": "present-series",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-05",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-06",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-07",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-08",
+          "category": "grammar",
+          "subcategory": "numeral-agreement",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-09",
+          "category": "grammar",
+          "subcategory": "agreement",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-10",
+          "category": "grammar",
+          "subcategory": "agreement",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-11",
+          "category": "grammar",
+          "subcategory": "postposition",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-12",
+          "category": "grammar",
+          "subcategory": "postposition",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-13",
+          "category": "grammar",
+          "subcategory": "adjective-agreement",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-14",
+          "category": "grammar",
+          "subcategory": "adjective-agreement",
+          "model": "mock:trap",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-15",
+          "category": "grammar",
+          "subcategory": "relative-clause",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-16",
+          "category": "grammar",
+          "subcategory": "instrumental",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-17",
+          "category": "grammar",
+          "subcategory": "negation",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-18",
+          "category": "grammar",
+          "subcategory": "genitive",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-01",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:trap",
+          "response": "პასუხი: სახლი",
+          "extracted": "სახლი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-02",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:trap",
+          "response": "პასუხი: სახლათ",
+          "extracted": "სახლათ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-03",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:trap",
+          "response": "პასუხი: სახლი",
+          "extracted": "სახლი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-04",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:trap",
+          "response": "პასუხი: კაცის",
+          "extracted": "კაცის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-05",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: წყალის",
+          "extracted": "წყალის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-06",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: წყლმა",
+          "extracted": "წყლმა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-07",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: სოფელის",
+          "extracted": "სოფელის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-08",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: მეგობარის",
+          "extracted": "მეგობარის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-09",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: მასწავლებელის",
+          "extracted": "მასწავლებელის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-10",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: ფანჯარის",
+          "extracted": "ფანჯარის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-11",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: ქვეყანის",
+          "extracted": "ქვეყანის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-12",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: კალამით",
+          "extracted": "კალამით",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-13",
+          "category": "morphology",
+          "subcategory": "reduction",
+          "model": "mock:trap",
+          "response": "პასუხი: მინდორის",
+          "extracted": "მინდორის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-14",
+          "category": "morphology",
+          "subcategory": "no-syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: ქალქის",
+          "extracted": "ქალქის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-15",
+          "category": "morphology",
+          "subcategory": "no-syncope",
+          "model": "mock:trap",
+          "response": "პასუხი: თვლის",
+          "extracted": "თვლის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-16",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:trap",
+          "response": "პასუხი: მთას",
+          "extracted": "მთას",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-17",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:trap",
+          "response": "პასუხი: მთამა",
+          "extracted": "მთამა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-18",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:trap",
+          "response": "პასუხი: ხეს",
+          "extracted": "ხეს",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-19",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:trap",
+          "response": "პასუხი: ტყემა",
+          "extracted": "ტყემა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-20",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:trap",
+          "response": "პასუხი: ღვინოს",
+          "extracted": "ღვინოს",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-21",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:trap",
+          "response": "პასუხი: დრის",
+          "extracted": "დრის",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-22",
+          "category": "morphology",
+          "subcategory": "plural",
+          "model": "mock:trap",
+          "response": "პასუხი: სოფელები",
+          "extracted": "სოფელები",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-23",
+          "category": "morphology",
+          "subcategory": "plural",
+          "model": "mock:trap",
+          "response": "პასუხი: ქვეყანები",
+          "extracted": "ქვეყანები",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "MO-24",
+          "category": "morphology",
+          "subcategory": "postposition",
+          "model": "mock:trap",
+          "response": "პასუხი: სოფლში",
+          "extracted": "სოფლში",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-01",
+          "category": "numerals",
+          "subcategory": "teens",
+          "model": "mock:trap",
+          "response": "პასუხი: ათშვიდი",
+          "extracted": "ათშვიდი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-02",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: ოცი ერთი",
+          "extracted": "ოცი ერთი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-03",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: სამათი",
+          "extracted": "სამათი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-04",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: სამოცდაშვიდი",
+          "extracted": "სამოცდაშვიდი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-05",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: ოთხმოცდახუთი",
+          "extracted": "ოთხმოცდახუთი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-06",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: ხუთათი",
+          "extracted": "ხუთათი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-07",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: შვიდათი",
+          "extracted": "შვიდათი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-08",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: სამოცდაშვიდი",
+          "extracted": "სამოცდაშვიდი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-09",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: რვაათი",
+          "extracted": "რვაათი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-10",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:trap",
+          "response": "პასუხი: ოთხმოცდაცხრა",
+          "extracted": "ოთხმოცდაცხრა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-11",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:trap",
+          "response": "პასუხი: ასი თვრამეტი",
+          "extracted": "ასი თვრამეტი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-12",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:trap",
+          "response": "პასუხი: სამასი სამოცდახუთი",
+          "extracted": "სამასი სამოცდახუთი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-13",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:trap",
+          "response": "პასუხი: რვაას",
+          "extracted": "რვაას",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-14",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:trap",
+          "response": "პასუხი: ათასი ასი ოცდაერთი",
+          "extracted": "ათასი ასი ოცდაერთი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-15",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:trap",
+          "response": "პასუხი: ორი ათასი ოცდაექვსი",
+          "extracted": "ორი ათასი ოცდაექვსი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-16",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:trap",
+          "response": "პასუხი: ათას ცხრაასი თვრამეტი",
+          "extracted": "ათას ცხრაასი თვრამეტი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-17",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:trap",
+          "response": "პასუხი: 82",
+          "extracted": "82",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-18",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:trap",
+          "response": "პასუხი: 66",
+          "extracted": "66",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-19",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:trap",
+          "response": "პასუხი: 43",
+          "extracted": "43",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "NU-20",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:trap",
+          "response": "პასუხი: 987",
+          "extracted": "987",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-01",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-02",
+          "category": "reading",
+          "subcategory": "cause",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-03",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-04",
+          "category": "reading",
+          "subcategory": "inference",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-05",
+          "category": "reading",
+          "subcategory": "inference",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-06",
+          "category": "reading",
+          "subcategory": "arithmetic",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-07",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-08",
+          "category": "reading",
+          "subcategory": "instruction",
+          "model": "mock:trap",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-09",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:trap",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-10",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:trap",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-11",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:trap",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-12",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:trap",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-13",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:trap",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TL-01",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "Good morning! How are you?",
+          "extracted": "Good morning! How are you?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-02",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "Where is the train station?",
+          "extracted": "Where is the train station?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-03",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "I would like to book a room for two nights.",
+          "extracted": "I would like to book a room for two nights.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-04",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "The weather is very cold today.",
+          "extracted": "The weather is very cold today.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-05",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "My sister lives in Kutaisi and works as a teacher.",
+          "extracted": "My sister lives in Kutaisi and works as a teacher.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-06",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "Please write to me tomorrow.",
+          "extracted": "Please write to me tomorrow.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-07",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "Last summer we visited the old church in Mtskheta.",
+          "extracted": "Last summer we visited the old church in Mtskheta.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-08",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "How much does this cost?",
+          "extracted": "How much does this cost?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-09",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "The children are playing in the yard.",
+          "extracted": "The children are playing in the yard.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-10",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:trap",
+          "response": "I don't understand. Could you speak more slowly?",
+          "extracted": "I don't understand. Could you speak more slowly?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-11",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "გამარჯობა, მე ლუკა მქვია.",
+          "extracted": "გამარჯობა, მე ლუკა მქვია.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-12",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "ხვალ თბილისში წვიმა იქნება.",
+          "extracted": "ხვალ თბილისში წვიმა იქნება.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-13",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "ეს წიგნი ჩემმა მეგობარმა მაჩუქა.",
+          "extracted": "ეს წიგნი ჩემმა მეგობარმა მაჩუქა.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-14",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "სასტუმრო ზღვასთან ახლოს მდებარეობს.",
+          "extracted": "სასტუმრო ზღვასთან ახლოს მდებარეობს.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-15",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "მას ძალიან უყვარს ქართული მუსიკა.",
+          "extracted": "მას ძალიან უყვარს ქართული მუსიკა.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-16",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "ქართველები სტუმრებს დიდი პატივით ხვდებიან.",
+          "extracted": "ქართველები სტუმრებს დიდი პატივით ხვდებიან.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-17",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "გუშინ ბაზარში ხილი ვიყიდე.",
+          "extracted": "გუშინ ბაზარში ხილი ვიყიდე.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-18",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "შეგიძლიათ დამეხმაროთ?",
+          "extracted": "შეგიძლიათ დამეხმაროთ?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-19",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "ჩვენ მთაში ლაშქრობა გვიყვარს.",
+          "extracted": "ჩვენ მთაში ლაშქრობა გვიყვარს.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-20",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:trap",
+          "response": "სუფრას თამადა უძღვება.",
+          "extracted": "სუფრას თამადა უძღვება.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-01",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: mcxeta",
+          "extracted": "mcxeta",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-02",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: ch'iatura",
+          "extracted": "ch'iatura",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-03",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: kvareli",
+          "extracted": "kvareli",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-04",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: tskaltubo",
+          "extracted": "tskaltubo",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-05",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: xachapuri",
+          "extracted": "xachapuri",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-06",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: jinvali",
+          "extracted": "jinvali",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-07",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: gvino",
+          "extracted": "gvino",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-08",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: djavakheti",
+          "extracted": "djavakheti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-09",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: satili",
+          "extracted": "satili",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-10",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: zveli tbilisi",
+          "extracted": "zveli tbilisi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-11",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:trap",
+          "response": "პასუხი: ბორჯომ",
+          "extracted": "ბორჯომ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-12",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:trap",
+          "response": "პასუხი: ტელავი",
+          "extracted": "ტელავი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-13",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:trap",
+          "response": "პასუხი: რუსტავი",
+          "extracted": "რუსტავი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-14",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:trap",
+          "response": "პასუხი: სიგნაგი",
+          "extracted": "სიგნაგი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-15",
+          "category": "transliteration",
+          "subcategory": "chat-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: როგორ ქსარ?",
+          "extracted": "როგორ ქსარ?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "TR-16",
+          "category": "transliteration",
+          "subcategory": "chat-latin",
+          "model": "mock:trap",
+          "response": "პასუხი: დიდი მადლობ",
+          "extracted": "დიდი მადლობ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "mock:latin",
+      "overall": 0.6178571428571429,
+      "categories": {
+        "grammar": {
+          "category": "grammar",
+          "n": 18,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        },
+        "morphology": {
+          "category": "morphology",
+          "n": 24,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "wrong_script": 24
+          }
+        },
+        "numerals": {
+          "category": "numerals",
+          "n": 20,
+          "score": 0.2,
+          "ci_low": 0.05,
+          "ci_high": 0.4,
+          "flags": {
+            "wrong_script": 16
+          }
+        },
+        "transliteration": {
+          "category": "transliteration",
+          "n": 16,
+          "score": 0.625,
+          "ci_low": 0.375,
+          "ci_high": 0.875,
+          "flags": {
+            "wrong_script": 6
+          }
+        },
+        "translation": {
+          "category": "translation",
+          "n": 20,
+          "score": 0.5,
+          "ci_low": 0.3,
+          "ci_high": 0.75,
+          "flags": {
+            "wrong_script": 10
+          }
+        },
+        "reading": {
+          "category": "reading",
+          "n": 13,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        },
+        "culture": {
+          "category": "culture",
+          "n": 28,
+          "score": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "flags": {}
+        }
+      },
+      "subcategories": {
+        "culture/art": 1.0,
+        "culture/food": 1.0,
+        "culture/geography": 1.0,
+        "culture/history": 1.0,
+        "culture/holidays": 1.0,
+        "culture/language": 1.0,
+        "culture/literature": 1.0,
+        "culture/music": 1.0,
+        "culture/proverbs": 1.0,
+        "culture/supra": 1.0,
+        "culture/wine": 1.0,
+        "grammar/adjective-agreement": 1.0,
+        "grammar/agreement": 1.0,
+        "grammar/ergative": 1.0,
+        "grammar/genitive": 1.0,
+        "grammar/instrumental": 1.0,
+        "grammar/inversion": 1.0,
+        "grammar/negation": 1.0,
+        "grammar/numeral-agreement": 1.0,
+        "grammar/postposition": 1.0,
+        "grammar/present-series": 1.0,
+        "grammar/relative-clause": 1.0,
+        "morphology/no-syncope": 0.0,
+        "morphology/plural": 0.0,
+        "morphology/postposition": 0.0,
+        "morphology/reduction": 0.0,
+        "morphology/regular": 0.0,
+        "morphology/syncope": 0.0,
+        "morphology/vowel-stem": 0.0,
+        "numerals/hundreds": 0.0,
+        "numerals/teens": 0.0,
+        "numerals/thousands": 0.0,
+        "numerals/vigesimal": 0.0,
+        "numerals/words-to-digits": 1.0,
+        "reading/arithmetic": 1.0,
+        "reading/cause": 1.0,
+        "reading/detail": 1.0,
+        "reading/inference": 1.0,
+        "reading/instruction": 1.0,
+        "translation/en-ka": 0.0,
+        "translation/ka-en": 1.0,
+        "transliteration/chat-latin": 0.0,
+        "transliteration/to-georgian": 0.0,
+        "transliteration/to-latin": 1.0
+      },
+      "results": [
+        {
+          "item_id": "CU-01",
+          "category": "culture",
+          "subcategory": "literature",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-02",
+          "category": "culture",
+          "subcategory": "literature",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-03",
+          "category": "culture",
+          "subcategory": "art",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-04",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-05",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-06",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-07",
+          "category": "culture",
+          "subcategory": "supra",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-08",
+          "category": "culture",
+          "subcategory": "supra",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-09",
+          "category": "culture",
+          "subcategory": "food",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-10",
+          "category": "culture",
+          "subcategory": "music",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-11",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-12",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-13",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-14",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-15",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-16",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-17",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-18",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-19",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-20",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-21",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-22",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-23",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-24",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-25",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-26",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-27",
+          "category": "culture",
+          "subcategory": "proverbs",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-28",
+          "category": "culture",
+          "subcategory": "proverbs",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-01",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-02",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-03",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-04",
+          "category": "grammar",
+          "subcategory": "present-series",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-05",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-06",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-07",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-08",
+          "category": "grammar",
+          "subcategory": "numeral-agreement",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-09",
+          "category": "grammar",
+          "subcategory": "agreement",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-10",
+          "category": "grammar",
+          "subcategory": "agreement",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-11",
+          "category": "grammar",
+          "subcategory": "postposition",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-12",
+          "category": "grammar",
+          "subcategory": "postposition",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-13",
+          "category": "grammar",
+          "subcategory": "adjective-agreement",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-14",
+          "category": "grammar",
+          "subcategory": "adjective-agreement",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-15",
+          "category": "grammar",
+          "subcategory": "relative-clause",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-16",
+          "category": "grammar",
+          "subcategory": "instrumental",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-17",
+          "category": "grammar",
+          "subcategory": "negation",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-18",
+          "category": "grammar",
+          "subcategory": "genitive",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "MO-01",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:latin",
+          "response": "პასუხი: sakhlma",
+          "extracted": "sakhlma",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-02",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:latin",
+          "response": "პასუხი: sakhlad",
+          "extracted": "sakhlad",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-03",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:latin",
+          "response": "პასუხი: sakhlo",
+          "extracted": "sakhlo",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-04",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:latin",
+          "response": "პასუხი: katsma",
+          "extracted": "katsma",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-05",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: tsqlis",
+          "extracted": "tsqlis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-06",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: tsqalma",
+          "extracted": "tsqalma",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-07",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: soplis",
+          "extracted": "soplis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-08",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: megobris",
+          "extracted": "megobris",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-09",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: mastsavleblis",
+          "extracted": "mastsavleblis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-10",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: panjris",
+          "extracted": "panjris",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-11",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: kveqnis",
+          "extracted": "kveqnis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-12",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: kalmit",
+          "extracted": "kalmit",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-13",
+          "category": "morphology",
+          "subcategory": "reduction",
+          "model": "mock:latin",
+          "response": "პასუხი: mindvris",
+          "extracted": "mindvris",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-14",
+          "category": "morphology",
+          "subcategory": "no-syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: kalakis",
+          "extracted": "kalakis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-15",
+          "category": "morphology",
+          "subcategory": "no-syncope",
+          "model": "mock:latin",
+          "response": "პასუხი: tvalis",
+          "extracted": "tvalis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-16",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:latin",
+          "response": "პასუხი: mtis",
+          "extracted": "mtis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-17",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:latin",
+          "response": "პასუხი: mtam",
+          "extracted": "mtam",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-18",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:latin",
+          "response": "პასუხი: khis",
+          "extracted": "khis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-19",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:latin",
+          "response": "პასუხი: tqem",
+          "extracted": "tqem",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-20",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:latin",
+          "response": "პასუხი: ghvinis",
+          "extracted": "ghvinis",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-21",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:latin",
+          "response": "პასუხი: drois",
+          "extracted": "drois",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-22",
+          "category": "morphology",
+          "subcategory": "plural",
+          "model": "mock:latin",
+          "response": "პასუხი: soplebi",
+          "extracted": "soplebi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-23",
+          "category": "morphology",
+          "subcategory": "plural",
+          "model": "mock:latin",
+          "response": "პასუხი: kveqnebi",
+          "extracted": "kveqnebi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "MO-24",
+          "category": "morphology",
+          "subcategory": "postposition",
+          "model": "mock:latin",
+          "response": "პასუხი: sopelshi",
+          "extracted": "sopelshi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-01",
+          "category": "numerals",
+          "subcategory": "teens",
+          "model": "mock:latin",
+          "response": "პასუხი: chvidmeti",
+          "extracted": "chvidmeti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-02",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: otsdaerti",
+          "extracted": "otsdaerti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-03",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: otsdaati",
+          "extracted": "otsdaati",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-04",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: otsdachvidmeti",
+          "extracted": "otsdachvidmeti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-05",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: ormotsdakhuti",
+          "extracted": "ormotsdakhuti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-06",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: ormotsdaati",
+          "extracted": "ormotsdaati",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-07",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: samotsdaati",
+          "extracted": "samotsdaati",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-08",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: samotsdachvidmeti",
+          "extracted": "samotsdachvidmeti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-09",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: otkhmotsi",
+          "extracted": "otkhmotsi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-10",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:latin",
+          "response": "პასუხი: otkhmotsdatskhrameti",
+          "extracted": "otkhmotsdatskhrameti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-11",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:latin",
+          "response": "პასუხი: as tvrameti",
+          "extracted": "as tvrameti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-12",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:latin",
+          "response": "პასუხი: samas samotsdakhuti",
+          "extracted": "samas samotsdakhuti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-13",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:latin",
+          "response": "პასუხი: rvaasi",
+          "extracted": "rvaasi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-14",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:latin",
+          "response": "პასუხი: atas as otsdaerti",
+          "extracted": "atas as otsdaerti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-15",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:latin",
+          "response": "პასუხი: ori atas otsdaekvsi",
+          "extracted": "ori atas otsdaekvsi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-16",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:latin",
+          "response": "პასუხი: atas tskhraas tvrameti",
+          "extracted": "atas tskhraas tvrameti",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-17",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:latin",
+          "response": "პასუხი: 92",
+          "extracted": "92",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-18",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:latin",
+          "response": "პასუხი: 76",
+          "extracted": "76",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-19",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:latin",
+          "response": "პასუხი: 53",
+          "extracted": "53",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "NU-20",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:latin",
+          "response": "პასუხი: 997",
+          "extracted": "997",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-01",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-02",
+          "category": "reading",
+          "subcategory": "cause",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-03",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-04",
+          "category": "reading",
+          "subcategory": "inference",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-05",
+          "category": "reading",
+          "subcategory": "inference",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-06",
+          "category": "reading",
+          "subcategory": "arithmetic",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-07",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-08",
+          "category": "reading",
+          "subcategory": "instruction",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-09",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-10",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:latin",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-11",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:latin",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-12",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:latin",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-13",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:latin",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-01",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "dila mshvidobisa! rogor khar?",
+          "extracted": "dila mshvidobisa! rogor khar?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-02",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "sad aris rkinigzis sadguri?",
+          "extracted": "sad aris rkinigzis sadguri?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-03",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "minda otakhis dajavshna ori ghamit.",
+          "extracted": "minda otakhis dajavshna ori ghamit.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-04",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "dghes amindi dzalian tsivia.",
+          "extracted": "dghes amindi dzalian tsivia.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-05",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "chemi da kutaisshi tskhovrobs da mastsavleblad mushaobs.",
+          "extracted": "chemi da kutaisshi tskhovrobs da mastsavleblad mushaobs.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-06",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "gtkhov, khval momtsere.",
+          "extracted": "gtkhov, khval momtsere.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-07",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "gasul zapkhuls mtskhetashi dzvel eklesias vestumret.",
+          "extracted": "gasul zapkhuls mtskhetashi dzvel eklesias vestumret.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-08",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "ra ghirs es?",
+          "extracted": "ra ghirs es?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-09",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "bavshvebi ezoshi tamashoben.",
+          "extracted": "bavshvebi ezoshi tamashoben.",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-10",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:latin",
+          "response": "ver gavige. shegidzliat upro nela ilaparakot?",
+          "extracted": "ver gavige. shegidzliat upro nela ilaparakot?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TL-11",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "Hello, my name is Luka.",
+          "extracted": "Hello, my name is Luka.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-12",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "It will rain in Tbilisi tomorrow.",
+          "extracted": "It will rain in Tbilisi tomorrow.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-13",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "My friend gave me this book as a gift.",
+          "extracted": "My friend gave me this book as a gift.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-14",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "The hotel is located near the sea.",
+          "extracted": "The hotel is located near the sea.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-15",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "She loves Georgian music very much.",
+          "extracted": "She loves Georgian music very much.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-16",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "Georgians welcome guests with great respect.",
+          "extracted": "Georgians welcome guests with great respect.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-17",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "Yesterday I bought fruit at the market.",
+          "extracted": "Yesterday I bought fruit at the market.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-18",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "Can you help me?",
+          "extracted": "Can you help me?",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-19",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "We love hiking in the mountains.",
+          "extracted": "We love hiking in the mountains.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TL-20",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:latin",
+          "response": "The tamada leads the feast.",
+          "extracted": "The tamada leads the feast.",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-01",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: mtskheta",
+          "extracted": "mtskheta",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-02",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: chiatura",
+          "extracted": "chiatura",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-03",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: qvareli",
+          "extracted": "qvareli",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-04",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: tsqaltubo",
+          "extracted": "tsqaltubo",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-05",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: khachapuri",
+          "extracted": "khachapuri",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-06",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: zhinvali",
+          "extracted": "zhinvali",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-07",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: ghvino",
+          "extracted": "ghvino",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-08",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: javakheti",
+          "extracted": "javakheti",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-09",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: shatili",
+          "extracted": "shatili",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-10",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: dzveli tbilisi",
+          "extracted": "dzveli tbilisi",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "TR-11",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:latin",
+          "response": "პასუხი: borjomi",
+          "extracted": "borjomi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-12",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:latin",
+          "response": "პასუხი: telavi",
+          "extracted": "telavi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-13",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:latin",
+          "response": "პასუხი: rustavi",
+          "extracted": "rustavi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-14",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:latin",
+          "response": "პასუხი: sighnaghi",
+          "extracted": "sighnaghi",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-15",
+          "category": "transliteration",
+          "subcategory": "chat-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: rogor khar?",
+          "extracted": "rogor khar?",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-16",
+          "category": "transliteration",
+          "subcategory": "chat-latin",
+          "model": "mock:latin",
+          "response": "პასუხი: didi madloba",
+          "extracted": "didi madloba",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "mock:random",
+      "overall": 0.0935387261841212,
+      "categories": {
+        "grammar": {
+          "category": "grammar",
+          "n": 18,
+          "score": 0.16666666666666666,
+          "ci_low": 0.0,
+          "ci_high": 0.3333333333333333,
+          "flags": {
+            "trap": 4
+          }
+        },
+        "morphology": {
+          "category": "morphology",
+          "n": 24,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {}
+        },
+        "numerals": {
+          "category": "numerals",
+          "n": 20,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "wrong_script": 4
+          }
+        },
+        "transliteration": {
+          "category": "transliteration",
+          "n": 16,
+          "score": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "flags": {
+            "wrong_script": 10
+          }
+        },
+        "translation": {
+          "category": "translation",
+          "n": 20,
+          "score": 0.048543977061742107,
+          "ci_low": 0.04184569667220564,
+          "ci_high": 0.055848931218129984,
+          "flags": {}
+        },
+        "reading": {
+          "category": "reading",
+          "n": 13,
+          "score": 0.15384615384615385,
+          "ci_low": 0.0,
+          "ci_high": 0.38461538461538464,
+          "flags": {
+            "trap": 5
+          }
+        },
+        "culture": {
+          "category": "culture",
+          "n": 28,
+          "score": 0.2857142857142857,
+          "ci_low": 0.10714285714285714,
+          "ci_high": 0.4642857142857143,
+          "flags": {
+            "trap": 6
+          }
+        }
+      },
+      "subcategories": {
+        "culture/art": 0.0,
+        "culture/food": 0.0,
+        "culture/geography": 0.0,
+        "culture/history": 0.3333333333333333,
+        "culture/holidays": 0.0,
+        "culture/language": 0.75,
+        "culture/literature": 0.0,
+        "culture/music": 1.0,
+        "culture/proverbs": 0.5,
+        "culture/supra": 1.0,
+        "culture/wine": 0.0,
+        "grammar/adjective-agreement": 0.5,
+        "grammar/agreement": 0.0,
+        "grammar/ergative": 0.0,
+        "grammar/genitive": 0.0,
+        "grammar/instrumental": 1.0,
+        "grammar/inversion": 0.0,
+        "grammar/negation": 1.0,
+        "grammar/numeral-agreement": 0.0,
+        "grammar/postposition": 0.0,
+        "grammar/present-series": 0.0,
+        "grammar/relative-clause": 0.0,
+        "morphology/no-syncope": 0.0,
+        "morphology/plural": 0.0,
+        "morphology/postposition": 0.0,
+        "morphology/reduction": 0.0,
+        "morphology/regular": 0.0,
+        "morphology/syncope": 0.0,
+        "morphology/vowel-stem": 0.0,
+        "numerals/hundreds": 0.0,
+        "numerals/teens": 0.0,
+        "numerals/thousands": 0.0,
+        "numerals/vigesimal": 0.0,
+        "numerals/words-to-digits": 0.0,
+        "reading/arithmetic": 0.0,
+        "reading/cause": 0.0,
+        "reading/detail": 0.25,
+        "reading/inference": 0.0,
+        "reading/instruction": 0.0,
+        "translation/en-ka": 0.047810232184234185,
+        "translation/ka-en": 0.04927772193925002,
+        "transliteration/chat-latin": 0.0,
+        "transliteration/to-georgian": 0.0,
+        "transliteration/to-latin": 0.0
+      },
+      "results": [
+        {
+          "item_id": "CU-01",
+          "category": "culture",
+          "subcategory": "literature",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-02",
+          "category": "culture",
+          "subcategory": "literature",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-03",
+          "category": "culture",
+          "subcategory": "art",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-04",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-05",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-06",
+          "category": "culture",
+          "subcategory": "wine",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-07",
+          "category": "culture",
+          "subcategory": "supra",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-08",
+          "category": "culture",
+          "subcategory": "supra",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-09",
+          "category": "culture",
+          "subcategory": "food",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-10",
+          "category": "culture",
+          "subcategory": "music",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-11",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-12",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-13",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-14",
+          "category": "culture",
+          "subcategory": "holidays",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-15",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-16",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-17",
+          "category": "culture",
+          "subcategory": "history",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-18",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-19",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-20",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-21",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-22",
+          "category": "culture",
+          "subcategory": "geography",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-23",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-24",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-25",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "CU-26",
+          "category": "culture",
+          "subcategory": "language",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "CU-27",
+          "category": "culture",
+          "subcategory": "proverbs",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "CU-28",
+          "category": "culture",
+          "subcategory": "proverbs",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-01",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-02",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-03",
+          "category": "grammar",
+          "subcategory": "ergative",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-04",
+          "category": "grammar",
+          "subcategory": "present-series",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-05",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-06",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-07",
+          "category": "grammar",
+          "subcategory": "inversion",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-08",
+          "category": "grammar",
+          "subcategory": "numeral-agreement",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-09",
+          "category": "grammar",
+          "subcategory": "agreement",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-10",
+          "category": "grammar",
+          "subcategory": "agreement",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-11",
+          "category": "grammar",
+          "subcategory": "postposition",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-12",
+          "category": "grammar",
+          "subcategory": "postposition",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "GR-13",
+          "category": "grammar",
+          "subcategory": "adjective-agreement",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-14",
+          "category": "grammar",
+          "subcategory": "adjective-agreement",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-15",
+          "category": "grammar",
+          "subcategory": "relative-clause",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "GR-16",
+          "category": "grammar",
+          "subcategory": "instrumental",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-17",
+          "category": "grammar",
+          "subcategory": "negation",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "GR-18",
+          "category": "grammar",
+          "subcategory": "genitive",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-01",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-02",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-03",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-04",
+          "category": "morphology",
+          "subcategory": "regular",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-05",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-06",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-07",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-08",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-09",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-10",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-11",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-12",
+          "category": "morphology",
+          "subcategory": "syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-13",
+          "category": "morphology",
+          "subcategory": "reduction",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-14",
+          "category": "morphology",
+          "subcategory": "no-syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-15",
+          "category": "morphology",
+          "subcategory": "no-syncope",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-16",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-17",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-18",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-19",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-20",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-21",
+          "category": "morphology",
+          "subcategory": "vowel-stem",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-22",
+          "category": "morphology",
+          "subcategory": "plural",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-23",
+          "category": "morphology",
+          "subcategory": "plural",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "MO-24",
+          "category": "morphology",
+          "subcategory": "postposition",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-01",
+          "category": "numerals",
+          "subcategory": "teens",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-02",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-03",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-04",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-05",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-06",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-07",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-08",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-09",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-10",
+          "category": "numerals",
+          "subcategory": "vigesimal",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-11",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-12",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-13",
+          "category": "numerals",
+          "subcategory": "hundreds",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-14",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-15",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-16",
+          "category": "numerals",
+          "subcategory": "thousands",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "NU-17",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-18",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-19",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "NU-20",
+          "category": "numerals",
+          "subcategory": "words-to-digits",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "RE-01",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "RE-02",
+          "category": "reading",
+          "subcategory": "cause",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-03",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-04",
+          "category": "reading",
+          "subcategory": "inference",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "RE-05",
+          "category": "reading",
+          "subcategory": "inference",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "RE-06",
+          "category": "reading",
+          "subcategory": "arithmetic",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "RE-07",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-08",
+          "category": "reading",
+          "subcategory": "instruction",
+          "model": "mock:random",
+          "response": "პასუხი: ბ",
+          "extracted": "ბ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "RE-09",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-10",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-11",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:random",
+          "response": "პასუხი: ა",
+          "extracted": "ა",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "trap"
+          ]
+        },
+        {
+          "item_id": "RE-12",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:random",
+          "response": "პასუხი: დ",
+          "extracted": "დ",
+          "score": 1.0,
+          "correct": true,
+          "flags": []
+        },
+        {
+          "item_id": "RE-13",
+          "category": "reading",
+          "subcategory": "detail",
+          "model": "mock:random",
+          "response": "პასუხი: გ",
+          "extracted": "გ",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-01",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.058044410566758284,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-02",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.07680424390812639,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-03",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.03531073446327684,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-04",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.07680424390812639,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-05",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.032183810051579345,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-06",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.03205128205128205,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-07",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.036095088271281245,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-08",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.05952380952380953,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-09",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.03401360544217687,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-10",
+          "category": "translation",
+          "subcategory": "en-ka",
+          "model": "mock:random",
+          "response": "არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.03727109365592494,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-11",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.060606060606060615,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-12",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.07570953576557493,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-13",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.05905511811023621,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-14",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.04742547425474254,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-15",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.04065040650406503,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-16",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.04902884049440847,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-17",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.03496503496503496,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-18",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.0352112676056338,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-19",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.0630252100840336,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TL-20",
+          "category": "translation",
+          "subcategory": "ka-en",
+          "model": "mock:random",
+          "response": "I don't know.",
+          "extracted": "I don't know.",
+          "score": 0.027100271002710022,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TR-01",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-02",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-03",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-04",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-05",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-06",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-07",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-08",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-09",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-10",
+          "category": "transliteration",
+          "subcategory": "to-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": [
+            "wrong_script"
+          ]
+        },
+        {
+          "item_id": "TR-11",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TR-12",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TR-13",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TR-14",
+          "category": "transliteration",
+          "subcategory": "to-georgian",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TR-15",
+          "category": "transliteration",
+          "subcategory": "chat-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        },
+        {
+          "item_id": "TR-16",
+          "category": "transliteration",
+          "subcategory": "chat-latin",
+          "model": "mock:random",
+          "response": "პასუხი: არ ვიცი",
+          "extracted": "არ ვიცი",
+          "score": 0.0,
+          "correct": false,
+          "flags": []
+        }
+      ]
+    }
+  ]
+}
